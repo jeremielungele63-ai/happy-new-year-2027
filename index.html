@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080808">
+  <title>Happy New Year 2027 | Jérémie Lungele</title>
+  <link rel="stylesheet" href="assets/css/style.css?v=20261231-5">
+</head>
+<body>
+
+  <div class="stars"></div>
+
+  <section id="personalGreeting" class="personal-greeting" hidden>
+    <div class="personal-label">UN MESSAGE SPÉCIAL POUR TOI</div>
+    <h2 id="personalTitle"></h2>
+    <p id="personalFrom"></p>
+    <p id="personalWish"></p>
+    <button type="button" id="personalCreate">
+      🎁 CRÉER MA PROPRE CARTE
+    </button>
+  </section>
+  <main class="hero">
+    <div class="year">2027</div>
+
+    <div class="message-container">
+      <h1 id="message">HAPPY NEW YEAR 2027</h1>
+    </div>
+
+    <p class="subtitle">Une célébration, un nouvel espoir, un nouveau départ.</p>
+
+    <div class="signature">
+      Créé par <strong>Ir. Jérémie Lungele</strong>
+    </div>
+
+    <div class="scroll">✦ BONNE ANNÉE ✦</div>
+
+    <button type="button" id="openGenerator" class="open-generator" onclick="document.getElementById('generator').scrollIntoView({behavior:'smooth',block:'start'})">
+      🎁 CRÉER MA CARTE DE VŒUX
+    </button>
+  </main>
+
+
+<section class="generator" id="generator">
+  <div class="generator-heading">
+    <span class="gold-label">VOS VŒUX, VOTRE SIGNATURE</span>
+    <h2>Crée ta carte 2027</h2>
+    <p>Partage un message spécial avec ceux que tu aimes.</p>
+  </div>
+
+  <div class="generator-layout">
+    <div class="card-form">
+      <label for="sender">Ton nom (expéditeur)</label>
+      <input id="sender" type="text" placeholder="Ex. Jérémie Lungele">
+
+      <label for="receiver">Nom du destinataire</label>
+      <input id="receiver" type="text" placeholder="Ex. Ma famille">
+
+      <label for="wishMessage">Ton message de vœux</label>
+      <textarea id="wishMessage" rows="4" placeholder="Que cette nouvelle année t'apporte bonheur, santé et réussite..."></textarea>
+
+      <p class="form-note">Ta carte se met à jour automatiquement.</p>
+    </div>
+
+    <div class="card-preview-area">
+      <div class="wish-card" id="wishCard">
+        <div class="card-stars">✦　 ✧　 ✦　 ✧　 ✦</div>
+        <div class="card-top">JÉRÉMIE LUNGELE PRÉSENTE</div>
+        <div class="card-year">2027</div>
+        <div class="card-title">HAPPY NEW YEAR</div>
+        <div class="card-line"></div>
+        <div class="card-to" id="previewReceiver">À : Ma famille</div>
+        <div class="card-message" id="previewMessage">
+          Que cette nouvelle année t'apporte bonheur, santé et réussite.
+        </div>
+        <div class="card-from" id="previewSender">De : Jérémie Lungele</div>
+        <div class="card-footer">UNE NOUVELLE ANNÉE, DE NOUVEAUX ESPOIRS</div>
+        <div class="card-stars bottom-stars">✧　 ✦　 ✧　 ✦　 ✧</div>
+      </div>
+
+      <div class="card-actions">
+        <button type="button" id="downloadCard">⬇ Télécharger la carte</button>
+        <button type="button" id="shareCard">WhatsApp</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="generator-signature">
+    Créé par <strong>Ir. Jérémie Lungele</strong>
+  </div>
+</section>
+\n  <script src="assets/js/app.js?v=20261231-4"></script>
+</body>
+</html>

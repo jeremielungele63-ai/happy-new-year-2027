@@ -1,0 +1,541 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  overflow: hidden;
+  background: radial-gradient(ellipse at center, #28200e 0%, #100d08 45%, #030303 100%);
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+.hero {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 25px;
+  position: relative;
+  z-index: 2;
+}
+
+.year {
+  font-size: clamp(100px, 25vw, 230px);
+  font-weight: 900;
+  letter-spacing: -8px;
+  background: linear-gradient(180deg, #fff9cf, #ffd700, #a76b00);
+  -webkit-background-clip: text;
+  color: transparent;
+  text-shadow: 0 0 45px rgba(255, 196, 0, .25);
+  animation: glow 3s infinite alternate;
+}
+
+.message-container {
+  min-height: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+h1 {
+  color: #ffe6a0;
+  font-size: clamp(25px, 6vw, 48px);
+  letter-spacing: 3px;
+  text-shadow: 0 0 20px #ffbd36;
+  animation: appear 1s ease;
+}
+
+.subtitle {
+  color: #ddd;
+  margin-top: 20px;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.signature {
+  margin-top: 55px;
+  color: #c9b98e;
+  font-size: 14px;
+  letter-spacing: 1px;
+}
+
+.signature strong {
+  color: #ffd700;
+}
+
+.scroll {
+  position: absolute;
+  bottom: 25px;
+  color: #e7bd55;
+  letter-spacing: 4px;
+  font-size: 11px;
+}
+
+.stars {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    radial-gradient(2px 2px at 20% 30%, #fff, transparent),
+    radial-gradient(2px 2px at 70% 20%, #ffd700, transparent),
+    radial-gradient(2px 2px at 40% 80%, #fff, transparent),
+    radial-gradient(2px 2px at 85% 70%, #ffd700, transparent);
+  background-size: 180px 180px;
+  animation: sparkle 5s linear infinite;
+}
+
+@keyframes glow {
+  from { filter: drop-shadow(0 0 10px #b8860b); }
+  to { filter: drop-shadow(0 0 35px #ffd700); }
+}
+
+@keyframes appear {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes sparkle {
+  from { opacity: .3; }
+  to { opacity: 1; }
+}
+
+/* CORRECTION DE LA VISIBILITE DES TEXTES */
+
+#fireworks,
+#confetti {
+  z-index: 0 !important;
+}
+
+.stars {
+  z-index: 0;
+}
+
+.hero {
+  position: relative;
+  z-index: 5;
+}
+
+.year {
+  position: relative;
+  z-index: 6;
+  filter: drop-shadow(0 0 12px rgba(255, 215, 0, .8));
+}
+
+.message-container,
+h1,
+.subtitle,
+.signature,
+.scroll {
+  position: relative;
+  z-index: 7;
+}
+
+h1 {
+  color: #fff4c4;
+  text-shadow:
+    0 0 5px #000,
+    0 0 12px #000,
+    0 0 18px #ffbd36;
+}
+
+.subtitle {
+  color: #ffffff;
+  text-shadow: 0 2px 8px #000;
+}
+
+.signature {
+  color: #ffffff;
+  text-shadow: 0 2px 8px #000;
+}
+
+/* GENERATEUR DE CARTES HAPPY NEW YEAR 2027 */
+
+body {
+  overflow-x: hidden;
+  overflow-y: auto;
+}
+
+.generator {
+  position: relative;
+  z-index: 10;
+  width: 100%;
+  min-height: 100vh;
+  padding: 65px 18px;
+  background: linear-gradient(180deg, #080808, #171208, #050505);
+  color: white;
+  text-align: center;
+}
+
+.generator-heading {
+  max-width: 700px;
+  margin: 0 auto 35px;
+}
+
+.gold-label {
+  color: #eac45c;
+  font-size: 11px;
+  letter-spacing: 4px;
+}
+
+.generator-heading h2 {
+  color: #ffd700;
+  font-size: clamp(30px, 7vw, 48px);
+  margin: 15px 0;
+}
+
+.generator-heading p {
+  color: #ddd;
+  line-height: 1.6;
+}
+
+.generator-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 30px;
+  max-width: 1000px;
+  margin: auto;
+  align-items: center;
+}
+
+.card-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  text-align: left;
+  padding: 22px;
+  background: #151515;
+  border: 1px solid #705719;
+  border-radius: 15px;
+}
+
+.card-form label {
+  color: #f3d47d;
+  font-size: 14px;
+}
+
+.card-form input,
+.card-form textarea {
+  width: 100%;
+  padding: 14px;
+  background: #080808;
+  border: 1px solid #66501c;
+  border-radius: 8px;
+  color: white;
+  font: inherit;
+  font-size: 15px;
+  outline: none;
+}
+
+.card-form input:focus,
+.card-form textarea:focus {
+  border-color: #ffd700;
+}
+
+.card-form textarea {
+  resize: vertical;
+}
+
+.form-note {
+  color: #b8a875;
+  font-size: 12px;
+}
+
+.wish-card {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  max-width: 440px;
+  min-height: 460px;
+  margin: auto;
+  padding: 35px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 17px;
+  background:
+    radial-gradient(ellipse at center, #29200d 0%, #100e09 55%, #030303 100%);
+  border: 3px solid #c69b32;
+  border-radius: 14px;
+  box-shadow: 0 0 30px rgba(255, 195, 0, .2);
+}
+
+.wish-card::before,
+.wish-card::after {
+  content: "✦";
+  position: absolute;
+  color: #ffd700;
+  font-size: 100px;
+  opacity: .12;
+}
+
+.wish-card::before {
+  top: 5px;
+  left: 10px;
+}
+
+.wish-card::after {
+  bottom: 5px;
+  right: 10px;
+}
+
+.card-stars {
+  color: #ffd700;
+  letter-spacing: 5px;
+  font-size: 16px;
+}
+
+.card-top {
+  color: #d8c58e;
+  font-size: 10px;
+  letter-spacing: 3px;
+}
+
+.card-year {
+  font-size: clamp(75px, 17vw, 115px);
+  font-weight: 900;
+  line-height: 1;
+  background: linear-gradient(180deg, #fff6c9, #ffd700, #a56b00);
+  -webkit-background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 0 15px rgba(255,215,0,.35));
+}
+
+.card-title {
+  color: #fff0b5;
+  font-size: 20px;
+  letter-spacing: 3px;
+  font-weight: bold;
+}
+
+.card-line {
+  width: 65%;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, #ffd700, transparent);
+}
+
+.card-to,
+.card-from {
+  color: #f5d77e;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+.card-message {
+  color: white;
+  font-size: 15px;
+  line-height: 1.7;
+  max-width: 320px;
+  overflow-wrap: anywhere;
+}
+
+.card-footer {
+  color: #d9b955;
+  font-size: 9px;
+  letter-spacing: 2px;
+  line-height: 1.6;
+}
+
+.card-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.card-actions button {
+  padding: 13px 17px;
+  border: 1px solid #ffd700;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #ffd700, #9e6c00);
+  color: #100c03;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.card-actions button:active {
+  transform: scale(.97);
+}
+
+.generator-signature {
+  margin-top: 50px;
+  color: #b9a56c;
+  font-size: 13px;
+}
+
+.generator-signature strong {
+  color: #ffd700;
+}
+
+@media (max-width: 700px) {
+  .generator-layout {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .wish-card {
+    min-height: 430px;
+  }
+}
+
+
+/* BOUTON D'ACCÈS AU GÉNÉRATEUR */
+.open-generator {
+  display: none;
+  margin: 25px auto 35px;
+  padding: 16px 24px;
+  background: linear-gradient(135deg, #ffe7a0, #d6ad45, #a87919);
+  color: #080808;
+  border: 2px solid #fff0bd;
+  border-radius: 40px;
+  font-size: 14px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  box-shadow: 0 0 22px rgba(255, 215, 0, 0.45);
+  cursor: pointer;
+  position: relative;
+  z-index: 20;
+}
+
+.open-generator.show {
+  display: block;
+  animation: appear 1s ease;
+}
+
+
+/* ACCUEIL PERSONNALISÉ */
+.personal-greeting {
+  position: relative;
+  z-index: 15;
+  margin: 25px auto;
+  width: calc(100% - 30px);
+  max-width: 700px;
+  padding: 28px 20px;
+  text-align: center;
+  color: #fff;
+  background: linear-gradient(145deg, #241b0b, #080808);
+  border: 2px solid #d6ad45;
+  border-radius: 18px;
+  box-shadow: 0 0 25px rgba(214,173,69,.25);
+}
+.personal-greeting[hidden] {
+  display: none !important;
+}
+.personal-label {
+  color: #ffd700;
+  font-size: 13px;
+  letter-spacing: 2px;
+  font-weight: bold;
+}
+.personal-greeting h2 {
+  color: #ffd700;
+  font-family: Georgia, serif;
+  font-size: 28px;
+  margin: 18px 0;
+}
+.personal-greeting p {
+  color: #fff;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+#personalCreate {
+  margin-top: 15px;
+  padding: 14px 22px;
+  border: 1px solid #ffe7a0;
+  border-radius: 30px;
+  background: linear-gradient(135deg, #ffe7a0, #d6ad45);
+  color: #080808;
+  font-weight: bold;
+}
+
+
+
+/* NOUVEAU DESIGN DE LA CARTE PERSONNALISÉE */
+#personalGreeting.personal-greeting {
+  display: block;
+  position: relative;
+  z-index: 50;
+  box-sizing: border-box;
+  width: calc(100% - 28px);
+  max-width: 620px;
+  margin: 25px auto 35px;
+  padding: 30px 20px;
+  overflow: hidden;
+  text-align: center;
+  color: #fff;
+  background:
+    radial-gradient(circle at top, rgba(218,175,65,.20), transparent 55%),
+    linear-gradient(145deg, #211806, #080808 70%);
+  border: 2px solid #d6ad45;
+  border-radius: 22px;
+  box-shadow: 0 0 25px rgba(214,173,69,.30),
+              inset 0 0 18px rgba(214,173,69,.08);
+}
+
+#personalGreeting[hidden] {
+  display: none !important;
+}
+
+#personalGreeting .personal-label {
+  color: #f6d77b;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  line-height: 1.7;
+  margin-bottom: 16px;
+}
+
+#personalGreeting #personalTitle {
+  color: #ffdc70;
+  font-family: Georgia, serif;
+  font-size: clamp(25px, 7vw, 34px);
+  line-height: 1.25;
+  margin: 12px 0 20px;
+  overflow-wrap: anywhere;
+  text-shadow: 0 0 12px rgba(255,215,0,.25);
+}
+
+#personalGreeting #personalFrom {
+  color: #e8e1d1;
+  font-size: 16px;
+  margin: 12px 0;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+#personalGreeting #personalWish {
+  color: #fff;
+  font-family: Georgia, serif;
+  font-size: 19px;
+  font-style: italic;
+  line-height: 1.7;
+  margin: 20px 0;
+  padding: 18px 10px;
+  border-top: 1px solid rgba(214,173,69,.5);
+  border-bottom: 1px solid rgba(214,173,69,.5);
+  overflow-wrap: anywhere;
+}
+
+#personalGreeting #personalCreate {
+  display: inline-block;
+  max-width: 100%;
+  margin-top: 12px;
+  padding: 15px 20px;
+  border: 1px solid #ffe7a0;
+  border-radius: 40px;
+  background: linear-gradient(135deg, #ffe7a0, #d6ad45);
+  color: #080808;
+  font-size: 14px;
+  font-weight: 800;
+  box-shadow: 0 0 18px rgba(214,173,69,.25);
+}
+
+#personalGreeting #personalCreate:active {
+  transform: scale(.96);
+}
