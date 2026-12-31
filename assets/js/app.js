@@ -506,7 +506,7 @@ document.getElementById("shareCard").addEventListener("click", () => {
     "❤️ Tu as une personne que tu aimes et à qui tu souhaites faire plaisir ?\n\n" +
     "🎁 Clique ici pour lui créer une jolie carte et lui souhaiter tes meilleurs vœux pour 2027 !\n\n" +
     "👇 CRÉE TA CARTE ICI 👇\n" +
-    siteUrl;
+    personalizedUrl.toString();
 
   const cardCanvas = makeWishCard();
 
