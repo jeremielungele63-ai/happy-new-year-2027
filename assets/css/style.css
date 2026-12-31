@@ -558,3 +558,16 @@ body {
   object-fit: cover;
   object-position: center;
 }
+
+.hero-portrait {
+  width: 85px !important;
+  height: 85px !important;
+  margin: 0 auto 12px !important;
+}
+
+.hero-portrait img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
