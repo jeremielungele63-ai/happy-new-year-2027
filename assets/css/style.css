@@ -539,3 +539,22 @@ body {
 #personalGreeting #personalCreate:active {
   transform: scale(.96);
 }
+
+/* PORTRAIT DU CREATEUR AU-DESSUS DE 2027 */
+.hero-portrait {
+  width: 125px;
+  height: 125px;
+  margin: 0 auto 18px;
+  border: 3px solid #d8ad45;
+  border-radius: 50%;
+  overflow: hidden;
+  box-shadow: 0 0 20px rgba(218, 174, 65, 0.45);
+}
+
+.hero-portrait img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
