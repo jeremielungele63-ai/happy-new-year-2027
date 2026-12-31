@@ -587,11 +587,10 @@ document.getElementById("copyCardLink").addEventListener("click", async () => {
 document.getElementById("facebookCard").addEventListener("click", () => {
   const url = getPersonalizedCardUrl();
 
-  const facebookUrl =
-    "https://www.facebook.com/sharer/sharer.php?u=" +
+  const facebookUrl = "https://www.facebook.com/sharer/sharer.php?u=" +
     encodeURIComponent(url);
 
-  window.location.href = facebookUrl;
+  window.open(facebookUrl, "_blank");
 });
 
 
