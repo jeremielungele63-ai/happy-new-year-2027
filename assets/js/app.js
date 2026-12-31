@@ -465,11 +465,15 @@ function makeWishCard() {
 
   c.fillStyle = "#d9b955";
   c.font = "25px Arial";
-  c.fillText("UNE NOUVELLE ANNÉE, DE NOUVEAUX ESPOIRS", 600, 1400);
+  c.fillText("UNE NOUVELLE ANNÉE, DE NOUVEAUX ESPOIRS", 600, 1370);
+
+  c.fillStyle = "#ffd700";
+  c.font = "bold 27px Arial";
+  c.fillText("Ce site est créé par Ir. Jérémie Lungele", 600, 1430);
 
   c.fillStyle = "#ffd700";
   c.font = "40px Georgia";
-  c.fillText("✧  ✦  ✧  ✦  ✧", 600, 1460);
+  c.fillText("✧  ✦  ✧  ✦  ✧", 600, 1470);
 
   return canvasCard;
 }
