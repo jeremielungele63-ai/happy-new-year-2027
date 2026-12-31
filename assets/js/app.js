@@ -554,4 +554,33 @@ document.getElementById("shareCard").addEventListener("click", () => {
   }, "image/png");
 });
 
+
+function getPersonalizedCardUrl() {
+  const url = new URL(
+    "https://jeremielungele63-ai.github.io/happy-new-year-2027/"
+  );
+
+  url.searchParams.set("to", receiverInput.value.trim() || "Ma famille");
+  url.searchParams.set("from", senderInput.value.trim() || "Jérémie Lungele");
+  url.searchParams.set(
+    "wish",
+    wishInput.value.trim() ||
+    "Que cette nouvelle année t'apporte bonheur, santé et réussite."
+  );
+
+  return url.toString();
+}
+
+document.getElementById("copyCardLink").addEventListener("click", async () => {
+  const url = getPersonalizedCardUrl();
+
+  try {
+    await navigator.clipboard.writeText(url);
+    alert("Lien personnalisé copié ! Tu peux maintenant l'envoyer.");
+  } catch (error) {
+    prompt("Copie ton lien personnalisé :", url);
+  }
+});
+
+
 updateWishCard();
